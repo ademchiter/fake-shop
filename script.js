@@ -5,6 +5,9 @@ fetch('https://fakestoreapi.com/products')
         // appeler afficherProduits
         //  afficherProduits(data)
 
+                
+afficherProduits(data)
+
 document.getElementById("button3").addEventListener("click", (e) =>{afficherProduits(data)})
 
 document.getElementById("button1").addEventListener("click", (e) =>{afficherProduitsMens(data)})
@@ -30,14 +33,17 @@ function afficherProduits(tableaudeproduits) {
         let description = produit.description
         let category = produit.category
         let image = produit.image
-
+        let rate=  produit.rating.rate
+       let count=  produit.rating.count
+  
             document.getElementById("section1").innerHTML += `<div class="card flex align-center">
                                         
         
                                         <img class="w-23"src="${image}"></p>     
                                          <div class="w-48">
                                         <h2>${titre}</h2>
-                                       <p>${category}</p>           </div>
+                                       <p>${category}</p>          
+                                <div class="flex>  <p class="prix w-23"> <i class="ph-fill ph-star"></i>${rate} (${count} avis) </p> </div></div>
                                         <p class="prix w-23">${price} €</p>
                              
 
@@ -59,14 +65,18 @@ function afficherProduitsMens(tableaudeproduits) {
         let description = produit.description
         let category = produit.category
         let image = produit.image
+        let rate=  produit.rating.rate
+       let count=  produit.rating.count
+  
         if (produit.category === "men's clothing"){
-            document.getElementById("section1").innerHTML += `<div class="card flex align-center">
+            document.getElementById("section1").innerHTML +=  `<div class="card flex align-center">
                                         
         
                                         <img class="w-23"src="${image}"></p>     
                                          <div class="w-48">
                                         <h2>${titre}</h2>
-                                       <p>${category}</p>           </div>
+                                       <p>${category}</p>          
+                                <div class="flex>  <p class="prix w-23"> <i class="ph-fill ph-star"></i>${rate} (${count} avis) </p> </div></div>
                                         <p class="prix w-23">${price} €</p>
                              
 
@@ -90,14 +100,17 @@ function afficherProduitsWomens(tableaudeproduits) {
         let description = produit.description
         let category = produit.category
         let image = produit.image
+        let rate=  produit.rating.rate
+       let count=  produit.rating.count
         if (produit.category === "women's clothing"){
-            document.getElementById("section1").innerHTML += `<div class="card flex align-center">
+            document.getElementById("section1").innerHTML +=  `<div class="card flex align-center">
                                         
         
                                         <img class="w-23"src="${image}"></p>     
                                          <div class="w-48">
                                         <h2>${titre}</h2>
-                                       <p>${category}</p>           </div>
+                                       <p>${category}</p>          
+                                <div class="flex>  <p class="prix w-23"> <i class="ph-fill ph-star"></i>${rate} (${count} avis) </p> </div></div>
                                         <p class="prix w-23">${price} €</p>
                              
 
