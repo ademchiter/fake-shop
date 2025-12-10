@@ -1,0 +1,75 @@
+/* RESET*/ 
+*
+{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+/* CLASSES FLEX BOX */
+
+.align-center {
+    align-items: center;
+}
+
+
+/* CLASSES DE LARGEUR */
+
+
+.w-23 {
+    width: 23%;
+}
+
+.w-48 {
+    width: 48%;
+}
+/* GENERIQUES, traitement des liens, listes à puces "a"...
+
+/* HEADER */
+
+/* HERO */
+
+/* SECTION 1  */
+
+#section1{
+    display: flex;
+    /* rend flexible les enfants*/
+    flex-wrap: wrap;
+
+        justify-content: space-between;
+    
+    }
+    
+/* SECTION 2 */
+
+/* FOOTER */
+
+.card{
+    background-color: rgb(111, 165, 150);
+    text-align: center;
+    border-radius: 30px;
+    width: 30%;
+margin-top: 40px;
+padding :20px;
+  
+}
+
+img{
+    width: 100px;
+}
+
+
+
+    /* rendre flexible un parent*/
+.flex {
+    display: flex;
+    /* rend flexible les enfants*/
+    flex-wrap: wrap;
+    /* si les enfants ne rentre pas à côte à côte, tu les renvoies à la ligne */
+}
+
+
+.prix{
+    background-color: black;
+    color:white;
+}
